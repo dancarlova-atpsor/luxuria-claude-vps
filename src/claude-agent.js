@@ -26,7 +26,7 @@ function aclient() {
    - SCRIEREA EDIT-URILOR pentru PR ruleaza pe OPUS — o singura trecere, doar cand chiar urmeaza
      un PR real pe repo. Acolo conteaza precizia (search/replace exact), nu volumul.
    ANTHROPIC_MODEL (vechi) ramane suportat: daca e setat, el devine modelul de analiza. */
-const ANALYSIS_MODEL = process.env.ANTHROPIC_ANALYSIS_MODEL || process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5-20250929';
+const ANALYSIS_MODEL = process.env.ANTHROPIC_ANALYSIS_MODEL || process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
 const PR_MODEL = process.env.ANTHROPIC_PR_MODEL || 'claude-opus-4-7';
 const PR_REFINE_MAX_ITER = 3;
 
